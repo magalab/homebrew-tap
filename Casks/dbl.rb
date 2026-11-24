@@ -1,6 +1,6 @@
 cask "dbl" do
-  version "0.1.6"
-  sha256 "a422904c65de0ae2c17a804e3f1e34d887dbfb354d16fbb3c84dcc73fa2ad623"
+  version "0.1.7"
+  sha256 "6776daf8811f63fd2b7e7de79b60b6403a2e5c8c5d251df5aef7ce297b037d57"
 
   url "https://github.com/magalab/dbl/releases/download/v#{version}/dbl-#{version}-arm64.dmg"
   name "DBL"
