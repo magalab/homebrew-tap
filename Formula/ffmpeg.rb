@@ -1,9 +1,9 @@
 class Ffmpeg < Formula
   desc "Video and audio transcoding tools for Apple Silicon"
   homepage "https://github.com/magalab/ffmpeg"
-  url "https://github.com/magalab/ffmpeg/releases/download/ffmpeg-v9.0.2/ffmpeg-9.0.2-macos15-arm64.tar.gz"
-  version "9.0.2"
-  sha256 "27cbecd88784c55162173de0456eae5bd72614308a8b655905f68e61d6da6729"
+  url "https://github.com/magalab/ffmpeg/releases/download/ffmpeg-v9.1/ffmpeg-9.1-macos15-arm64.tar.gz"
+  version "9.1"
+  sha256 "7ebefb71c77ec8ebb29b150aac169e82f1561d676f0330ebacb6ba7fedca0f86"
   license "GPL-2.0-or-later"
 
   depends_on arch: :arm64
@@ -16,9 +16,12 @@ class Ffmpeg < Formula
 
   test do
     probe_codec = lambda do |file, stream|
-      shell_output(
-        "#{bin}/ffprobe -v error -select_streams #{stream} "           "-show_entries stream=codec_name "           "-of default=noprint_wrappers=1:nokey=1 #{testpath}/#{file}"
-      ).strip
+      command = [
+        "#{bin}/ffprobe -v error -select_streams #{stream}",
+        "-show_entries stream=codec_name",
+        "-of default=noprint_wrappers=1:nokey=1 #{testpath}/#{file}",
+      ].join(" ")
+      shell_output(command).strip
     end
 
     assert_match version.to_s, shell_output("#{bin}/ffmpeg -version")
