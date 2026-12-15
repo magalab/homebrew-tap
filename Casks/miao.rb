@@ -1,8 +1,8 @@
 cask "miao" do
-  version "0.2.2"
-  sha256 "95096ea85976ca01679fdccd231651a00fdcebcd1cfb4d973199d6f152b458f9"
+  version "0.3.0"
+  sha256 "53cc844a7efeaca68c8759281936b86d88d5f00394f3e3f13d69e35d818d3f66"
 
-  url "https://github.com/magalab/meow/releases/download/v0.2.2/Miao_#{version}_arm64.dmg"
+  url "https://github.com/magalab/meow/releases/download/v0.3.0/Miao_#{version}_arm64.dmg"
   name "Miao"
   desc "Meow voice edition with offline speech recognition"
   homepage "https://github.com/magalab/meow"
