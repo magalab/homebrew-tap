@@ -1,8 +1,8 @@
 cask "meow" do
-  version "0.4.1"
-  sha256 "8e52f8dbbbda42ce1284e4723a2570632319959c9533e0d7f81c43993e392be7"
+  version "0.4.2"
+  sha256 "8104e8a0c9905a9551bfc6ae642eff83040745677c524859d6bc1dad71d36d04"
 
-  url "https://github.com/magalab/meow/releases/download/v0.4.1/Meow_#{version}_arm64.dmg"
+  url "https://github.com/magalab/meow/releases/download/v0.4.2/Meow_#{version}_arm64.dmg"
   name "Meow"
   desc "Lightweight launcher with gadgets"
   homepage "https://github.com/magalab/meow"
