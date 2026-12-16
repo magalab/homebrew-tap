@@ -1,16 +1,8 @@
 cask "codux" do
-  version "2.0.4"
+  version "2.0.7"
+  sha256 "51d0d3a0317c29afc3735ec859812db6ae2f17e8aea854a304d70a319b32f500"
 
-  on_arm do
-    sha256 "6ae781a5a9c65630804198d8fc333d7a2c345c7ac455c3e615621d8dc8b83978"
-    url "https://github.com/magalab/codux/releases/download/v#{version}/codux-macos-aarch64.dmg"
-  end
-
-  on_intel do
-    sha256 "1b266c2271f0faec01bd76b5082abfe4aabc1bd371ad2be020f16a47c8706fb0"
-    url "https://github.com/magalab/codux/releases/download/v#{version}/codux-macos-x86_64.dmg"
-  end
-
+  url "https://github.com/magalab/codux/releases/download/v#{version}/codux-macos-aarch64.dmg"
   name "Codux"
   desc "Native terminal workspace for AI coding tools"
   homepage "https://github.com/magalab/codux"
@@ -20,6 +12,7 @@ cask "codux" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Codux.app"
