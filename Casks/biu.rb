@@ -1,6 +1,6 @@
 cask "biu" do
-  version "0.4.3"
-  sha256 "1d97ec929a32b1589c8cf2938f7a7105c7298d51b1d65eeebb3ae63878971e67"
+  version "0.4.4"
+  sha256 "78d70b243f46a571fe9da00b812ef6d8aca0967ae706b88a4fa95d25ab2611b2"
 
   url "https://github.com/magalab/biu/releases/download/v#{version}/Biu_#{version}_arm64.dmg"
   name "Biu"
