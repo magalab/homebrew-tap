@@ -3,7 +3,7 @@ class Ffmpeg < Formula
   homepage "https://github.com/magalab/ffmpeg"
   url "https://github.com/magalab/ffmpeg/releases/download/v9.1/ffmpeg-9.1-macos15-arm64.tar.gz"
   version "9.1"
-  sha256 "71cc13b22dce8aebb174ae7d94326b8ad4b25982cd4de2918a86d0f31f9b44f3"
+  sha256 "1384883acd87ff77ef06a04af83155e5f303b3d558fc25f8570edb9ba34466bd"
   license "GPL-2.0-or-later"
 
   depends_on arch: :arm64
@@ -37,6 +37,11 @@ class Ffmpeg < Formula
     assert_match "libvpx-vp9", output
     assert_match "libvorbis", output
     assert_match "libsvtav1", output
+    assert_match "libwebp", output
+
+    filters = shell_output("#{bin}/ffmpeg -hide_banner -filters 2>&1")
+    assert_match "drawtext", filters
+    assert_match "subtitles", filters
 
     system bin/"ffmpeg", "-hide_banner", "-v", "error", "-y", "-f", "lavfi",
            "-i", "testsrc2=duration=1:size=320x240:rate=30", "-c:v",
