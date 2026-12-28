@@ -3,7 +3,7 @@ class Ffmpeg < Formula
   homepage "https://github.com/magalab/ffmpeg"
   url "https://github.com/magalab/ffmpeg/releases/download/ffmpeg-v9.1/ffmpeg-9.1-macos15-arm64.tar.gz"
   version "9.1"
-  sha256 "7ebefb71c77ec8ebb29b150aac169e82f1561d676f0330ebacb6ba7fedca0f86"
+  sha256 "71cc13b22dce8aebb174ae7d94326b8ad4b25982cd4de2918a86d0f31f9b44f3"
   license "GPL-2.0-or-later"
 
   depends_on arch: :arm64
