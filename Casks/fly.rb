@@ -1,8 +1,8 @@
 cask "fly" do
-  version "0.2.0"
-  sha256 "1f58a3809e4a4dfdda33424496fb968d0f2cd99967c5ada471376a931bf6af65"
+  version "0.2.1"
+  sha256 "8c3bb23489b06e7b90864ddd8075477ed4220acd385579d280583f261831c631"
 
-  url "https://github.com/magalab/fly/releases/download/v0.2.0/fly-#{version}-arm64.dmg"
+  url "https://github.com/magalab/fly/releases/download/v0.2.1/fly-#{version}-arm64.dmg"
   name "Fly"
   desc "Lightweight native cross-platform proxy client"
   homepage "https://github.com/magalab/fly"
