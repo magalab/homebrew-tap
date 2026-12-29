@@ -12,6 +12,13 @@ cask "fly" do
 
   app "Fly.app"
 
+  zap trash: [
+    "~/Library/Application Support/Fly",
+    "~/Library/Application Support/tech.lury.fly",
+    "~/Library/Caches/tech.lury.fly",
+    "~/Library/Preferences/tech.lury.fly.plist",
+  ]
+
   caveats <<~EOS
     Fly uses an ad-hoc signature and is not notarized by Apple. On first launch,
     macOS may block it. First allow Fly in System Settings > Privacy & Security.
@@ -19,11 +26,4 @@ cask "fly" do
 
       xattr -dr com.apple.quarantine /Applications/Fly.app
   EOS
-
-  zap trash: [
-    "~/Library/Application Support/Fly",
-    "~/Library/Application Support/tech.lury.fly",
-    "~/Library/Caches/tech.lury.fly",
-    "~/Library/Preferences/tech.lury.fly.plist",
-  ]
 end
